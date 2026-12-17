@@ -142,3 +142,7 @@ Guru Nanak Institute of Technology, Hyderabad
 GitHub: https://github.com/kinnerasameer
 
 Developed as part of a Software Developer Intern technical assessment.
+
+
+## Application Screenshot
+![TaskFlow Dashboard](./taskflow-dashboard.png)
