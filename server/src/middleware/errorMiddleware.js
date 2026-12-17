@@ -1,10 +1,14 @@
-
 const errorMiddleware = (error, req, res, next) => {
   console.error(error);
 
   if (error.name === "ValidationError") {
+    const errors = Object.values(error.errors).map(
+      (err) => err.message
+    );
+    const message = `Task validation failed: ${errors.join(", ")}`;
     return res.status(400).json({
-      message: error.message,
+      message,
+      details: errors,
     });
   }
 
