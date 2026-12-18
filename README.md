@@ -29,12 +29,18 @@ TaskFlow/
 ├── server/
 │   ├── src/
 │   │   ├── config/
+│   │   │   └── db.js
 │   │   ├── controllers/
+│   │   │   └── taskController.js
 │   │   ├── middleware/
+│   │   │   └── errorMiddleware.js
 │   │   ├── models/
+│   │   │   └── Task.js
 │   │   ├── routes/
+│   │   │   └── taskRoutes.js
 │   │   └── server.js
-│   └── .env (local only; not committed)
+│   └── .env
+├── taskflow-dashboard.png
 └── README.md
 ```
 
